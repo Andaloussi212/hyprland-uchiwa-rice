@@ -1,0 +1,108 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "Font Awesome 6 Free", monospace;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(10, 10, 14, 0.88);
+    color: #e6e6e6;
+    border-top: 1px solid rgba(150, 0, 20, 0.85);
+}
+
+#workspaces {
+    background: rgba(20, 20, 26, 0.95);
+    margin: 4px 6px;
+    padding: 0 6px;
+    border-radius: 10px;
+    border: 1px solid rgba(120, 0, 20, 0.55);
+}
+
+#workspaces button {
+    color: #777777;
+    background: transparent;
+    padding: 0 8px;
+    margin: 2px;
+    border-radius: 8px;
+}
+
+#workspaces button.active {
+    color: #ff2a3d;
+    background: rgba(120, 0, 20, 0.35);
+}
+
+#workspaces button:hover {
+    color: #ffffff;
+    background: rgba(180, 0, 30, 0.35);
+}
+
+#window {
+    color: #cccccc;
+    margin: 0 8px;
+}
+
+#clock,
+#pulseaudio,
+#network,
+#bluetooth,
+#battery,
+#cpu,
+#memory,
+#tray {
+    background: rgba(20, 20, 26, 0.92);
+    color: #e6e6e6;
+    margin: 4px 4px;
+    padding: 0 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(120, 0, 20, 0.45);
+}
+
+#clock {
+    color: #ff2a3d;
+    font-weight: bold;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: #ff4d5d;
+}
+
+#network.disconnected {
+    color: #ff2a3d;
+}
+
+tooltip {
+    background: rgba(10, 10, 14, 0.95);
+    border: 1px solid rgba(180, 0, 30, 0.8);
+    border-radius: 10px;
+}
+
+tooltip label {
+    color: #e6e6e6;
+}
+
+#taskbar {
+    background: rgba(20, 20, 26, 0.92);
+    margin: 4px 6px;
+    padding: 0 6px;
+    border-radius: 10px;
+    border: 1px solid rgba(120, 0, 20, 0.45);
+}
+
+#taskbar button {
+    background: transparent;
+    padding: 0 8px;
+    margin: 2px;
+    border-radius: 8px;
+}
+
+#taskbar button.active {
+    background: rgba(120, 0, 20, 0.45);
+    border-bottom: 2px solid #ff2a3d;
+}
+
+#taskbar button:hover {
+    background: rgba(180, 0, 30, 0.35);
+}

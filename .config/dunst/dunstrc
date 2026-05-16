@@ -1,0 +1,78 @@
+[global]
+    monitor = 0
+    follow = mouse
+
+    width = 360
+    height = 120
+    origin = top-right
+    offset = 20x50
+    scale = 0
+
+    notification_limit = 3
+
+    progress_bar = true
+    progress_bar_height = 8
+    progress_bar_frame_width = 1
+    progress_bar_min_width = 150
+    progress_bar_max_width = 320
+
+    indicate_hidden = yes
+    transparency = 8
+    separator_height = 2
+    padding = 12
+    horizontal_padding = 12
+    text_icon_padding = 8
+    frame_width = 2
+    frame_color = "#e11d48"
+    separator_color = frame
+
+    sort = yes
+    idle_threshold = 120
+
+    font = JetBrainsMono Nerd Font 10
+
+    line_height = 2
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+
+    show_age_threshold = 60
+    ellipsize = middle
+    ignore_newline = no
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = yes
+
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+
+    sticky_history = yes
+    history_length = 20
+
+    browser = brave-browser
+
+    always_run_script = true
+    title = Dunst
+    class = Dunst
+    corner_radius = 14
+    ignore_dbusclose = false
+
+[urgency_low]
+    background = "#09090b"
+    foreground = "#e5e7eb"
+    frame_color = "#7f1d1d"
+    timeout = 2
+
+[urgency_normal]
+    background = "#09090b"
+    foreground = "#f3f4f6"
+    frame_color = "#e11d48"
+    timeout = 2
+
+[urgency_critical]
+    background = "#1a0508"
+    foreground = "#ffffff"
+    frame_color = "#ff003c"
+    timeout = 0

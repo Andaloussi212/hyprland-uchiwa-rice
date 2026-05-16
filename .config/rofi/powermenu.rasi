@@ -1,0 +1,67 @@
+* {
+    bg: #09090b;
+    bg-alt: #15151c;
+    fg: #f3f4f6;
+    red: #e11d48;
+    red-dark: #7f1d1d;
+
+    background-color: transparent;
+    text-color: @fg;
+    font: "JetBrainsMono Nerd Font 13";
+}
+
+window {
+    width: 22%;
+    border: 2px;
+    border-color: @red;
+    border-radius: 18px;
+    background-color: @bg;
+    padding: 18px;
+}
+
+mainbox {
+    background-color: @bg;
+    spacing: 12px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 12px;
+    border: 1px;
+    border-color: @red-dark;
+    padding: 10px;
+    children: [prompt];
+}
+
+prompt {
+    text-color: @red;
+    font: "JetBrainsMono Nerd Font Bold 13";
+}
+
+listview {
+    background-color: @bg;
+    lines: 4;
+    spacing: 8px;
+    fixed-height: true;
+}
+
+element {
+    background-color: @bg-alt;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+element selected {
+    background-color: @red-dark;
+    border: 1px;
+    border-color: @red;
+}
+
+element-text {
+    text-color: @fg;
+    horizontal-align: 0.5;
+}
+
+element selected element-text {
+    text-color: #ffffff;
+}

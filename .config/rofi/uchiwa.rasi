@@ -1,0 +1,76 @@
+* {
+    bg: #0b0b0f;
+    bg-alt: #15151c;
+    fg: #f2f2f2;
+    muted: #9a9a9a;
+    red: #d11f1f;
+    red-dark: #7a0f0f;
+
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 45%;
+    border: 2px;
+    border-color: @red;
+    border-radius: 18px;
+    background-color: @bg;
+    padding: 18px;
+}
+
+mainbox {
+    background-color: @bg;
+    spacing: 12px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border: 1px;
+    border-color: @red;
+    border-radius: 12px;
+    padding: 10px;
+    children: [prompt, entry];
+}
+
+prompt {
+    text-color: @red;
+    padding: 0 10px 0 0;
+}
+
+entry {
+    text-color: @fg;
+    placeholder: "chercher une app...";
+    placeholder-color: @muted;
+}
+
+listview {
+    background-color: @bg;
+    lines: 8;
+    spacing: 8px;
+    fixed-height: true;
+}
+
+element {
+    background-color: @bg-alt;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+element selected {
+    background-color: @red-dark;
+    border: 1px;
+    border-color: @red;
+}
+
+element-text {
+    text-color: @fg;
+}
+
+element selected element-text {
+    text-color: #ffffff;
+}
+
+element-icon {
+    size: 24px;
+}

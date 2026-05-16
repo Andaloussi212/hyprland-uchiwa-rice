@@ -1,0 +1,8 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    display-drun: "Apps";
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+@theme "uchiwa"
